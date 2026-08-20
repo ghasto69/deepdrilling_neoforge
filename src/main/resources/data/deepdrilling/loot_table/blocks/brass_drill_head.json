@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:dynamic",
+          "name": "deepdrilling:drill_data"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "deepdrilling:blocks/brass_drill_head"
+}

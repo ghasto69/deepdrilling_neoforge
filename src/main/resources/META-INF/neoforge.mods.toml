@@ -1,0 +1,52 @@
+modLoader = "javafml"
+loaderVersion = "[0,)"
+issueTrackerURL = "https://github.com/BeeIsYou/deepdrilling"
+license = "MIT"
+
+[[mods]]
+modId = "deepdrilling"
+version = "${mod_version}+neoforge-${minecraft_version}"
+displayName = "Deep Drilling"
+authors = "beeisyou"
+description = '''
+An addon for Create, adding powerful drills that extract ores from deep within the earth
+'''
+logoFile = "icon.png"
+
+[[mixins]]
+config = "deepdrilling.mixins.json"
+
+[[dependencies.deepdrilling]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.deepdrilling]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.deepdrilling]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.4,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.deepdrilling]]
+modId = "ponder"
+type = "required"
+versionRange = "[1.0.46,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.deepdrilling]]
+modId = "flywheel"
+type = "required"
+versionRange = "[1.0.0,2.0)"
+ordering = "AFTER"
+side = "CLIENT"

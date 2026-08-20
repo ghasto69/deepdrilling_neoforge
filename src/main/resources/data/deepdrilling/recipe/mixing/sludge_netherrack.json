@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "create:cinder_flour"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "deepdrilling:sludge"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:netherrack"
+    }
+  ],
+  "heat_requirement": "heated"
+}

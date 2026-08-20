@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "create:flywheel"
+    },
+    "H": {
+      "item": "create:electron_tube"
+    },
+    "I": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "pattern": [
+    "IHI",
+    "HGH",
+    "IHI"
+  ],
+  "result": {
+    "id": "deepdrilling:drill_core"
+  },
+  "show_notification": true
+}

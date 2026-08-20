@@ -1,0 +1,7 @@
+{
+  "parent": "deepdrilling:block/base_drill_head",
+  "textures": {
+    "0": "create:block/brass_block"
+  },
+  "render_type": "minecraft:cutout"
+}

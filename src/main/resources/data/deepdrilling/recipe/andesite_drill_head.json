@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "IHI",
+    "GFG"
+  ],
+  "key": {
+    "I": {
+      "item": "create:andesite_alloy"
+    },
+    "H": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "create:industrial_iron_block"
+    },
+    "F": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "deepdrilling:andesite_drill_head"
+  }
+}
